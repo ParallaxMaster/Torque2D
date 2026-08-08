@@ -201,7 +201,7 @@ function WildlifeVsPoachers::spawnEnvironment( %this )
         %grass.Position = getRandomF( -%half, %half ) SPC getRandomF( -%half, %half );
         %grass.SceneLayer = 24;
         %grass.SceneGroup = 24;
-        %grass.PickingAllowed = false;
+        %grass.PickingAllowed = true;
         SandboxScene.add( %grass );
         WildlifeVsPoachers.grassPatches.add( %grass );
     }
@@ -577,6 +577,9 @@ function WildlifeVsPoachers::endGame( %this, %result )
     WildlifeVsPoachers.gameEndType = %result;
     WildlifeVsPoachers.showReplayPrompt = false;
     WildlifeVsPoachers.stateDeadline = getSimTime() + 8000;
+
+    SandboxWindow.setCameraPosition( 0, 0 );
+    SandboxWindow.setViewLimitOff();
 
     SandboxScene.clear();
     %this.createBackdrop( %result );
