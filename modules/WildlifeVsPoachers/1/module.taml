@@ -1,0 +1,10 @@
+<ModuleDefinition
+	ModuleId="WildlifeVsPoachers"
+	VersionId="1"
+	Description="Wildlife vs Poachers prototype game mode."
+	Dependencies="ToyAssets=1"
+	Type="toy"
+	ToyCategoryIndex="20"
+	ScriptFile="main.cs"
+	CreateFunction="create"
+	DestroyFunction="destroy"/>
